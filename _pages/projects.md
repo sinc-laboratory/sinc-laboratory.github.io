@@ -1,7 +1,9 @@
 ---
 layout: single
-title: "Projects"
-permalink: /projects/
+title: "Research Areas"
+permalink: /research/
+redirect_from:
+  - /projects/
 classes: wide2
 ---
 

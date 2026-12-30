@@ -4,8 +4,8 @@ main:
      url: /about/
    - title: "People"
      url: /people/
-   - title: "Projects"
-     url: /projects/
+   - title: "Research Areas"
+     url: /research/
    - title: "Publications"
      url: /publications/
    - title: "Resources"
