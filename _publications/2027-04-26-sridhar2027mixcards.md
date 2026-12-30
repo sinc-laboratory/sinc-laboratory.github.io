@@ -14,5 +14,5 @@ data: 'https://doi.org/10.5281/zenodo.23702059'
 dataname: 'MixCardBench dataset'
 categories: 
   - Environmental Machine Listening
-citation: 'Sridhar, S.*, Kim, Y.*, Morais, G.*, Wu, L.Y., Kucukoglu, M.A., Seetharaman, P., May, L., Cartwright, M.&#8224;, Fuentes, M.&#8224; MixCards: Evaluating Structured Descriptions of Multi-Source Sound Scenes. In <i>Proceedings of the International Conference on Learning Representations (ICLR)</i>, 2027. (*, &#8224; equal contribution)'
+citation: 'Sridhar, S.*, Kim, Y.*, Morais, G.*, Wu, L.Y., Kucukoglu, M.A., Seetharaman, P., May, L., Cartwright, M.&#8224;, Fuentes, M.&#8224; MixCards: Evaluating Structured Descriptions of Multi-Source Sound Scenes. To appear in <i>Proceedings of the International Conference on Learning Representations (ICLR)</i>, 2027. (*, &#8224; equal contribution)'
 ---

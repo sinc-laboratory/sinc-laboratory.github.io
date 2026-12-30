@@ -9,21 +9,23 @@ classes: wide2
 {% endif %}
 
 <p>
-    <a href='{{ page.paperurl }}'><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i></a>
+    {% if page.paperurl %}<a href='{{ page.paperurl }}'><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i></a>{% endif %}
     {% if page.presentation %}
          <a href='{{ page.presentation }}'><i class="fas fa-fw fa-file-powerpoint" aria-hidden="true"></i></a>
     {% endif %}
     {% if page.poster %}
          <a href='{{ page.poster }}'><i class="fas fa-fw fa-file-image" aria-hidden="true"></i></a>
     {% endif %}
-    <a href='{{ page.paperurl }}' class="citation">{{ page.citation }}</a>
+    {% if page.paperurl %}<a href='{{ page.paperurl }}' class="citation">{{ page.citation }}</a>{% else %}<span class="citation">{{ page.citation }}</span>{% endif %}
 </p>
 
 {% if page.image %}
     <img src="{{ page.image }}" class="publication__image align-{{ page.imagealign | default: 'center' }}" width="{{ page.imagewidth | default: '50' }}%">
 {% endif %}
+{% if page.abstract %}
 <h3 class="publication__abstract">Abstract</h3>
 <p>{{ page.abstract | newline_to_br | smartify }}</p>
+{% endif %}
 
 
 {% if page.code or page.data%}

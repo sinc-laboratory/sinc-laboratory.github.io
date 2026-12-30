@@ -29,7 +29,7 @@ Recent Publications
 {% assign recentPublications = site.publications | reverse %}
 {% for post in recentPublications limit:5 %}
   <p class="archive__item-excerpt" itemprop="description">
-    <a href="{{ post.paperurl }}"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i></a>
+    {% if post.paperurl %}<a href="{{ post.paperurl }}"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i></a>{% endif %}
     <a href="{{ post.permalink }}">
     {{ post.citation }} </a>
   </p>

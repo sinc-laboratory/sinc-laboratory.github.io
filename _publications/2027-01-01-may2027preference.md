@@ -1,0 +1,13 @@
+---
+layout: default-publication
+title: "Preference-Driven Personalization of Music Captions for Deaf and Hard-of-Hearing Audiences"
+collection: publications
+permalink: /publications/2027-01-01-may2027preference
+abstract: "Access to information about the music playing in audio-visual media is vital to comprehension and enjoyment, particularly for D/deaf and Hard-of-Hearing (DHH) audiences. Previous work has shown that DHH viewers have unique personal preferences for how non-speech information, like music, should be captioned. Despite recent advances in AI-driven automatic captioning, current automated systems often perpetuate the flawed assumption that there is a single \"correct\" way to caption music, overlooking the diverse preferences of DHH audiences as well as broader viewer populations. Rather than relying on systems to generate a single, definitive caption in an end-to-end manner, we advocate for approaches that treat AI as a tool to support flexible, personalized captioning aligned with individual user needs that supports existing captioning practices rather than aiming to completely automate the process. Here, we investigate the problem space of music caption personalization by (1) investigating user mental models of factors influencing music caption preferences through a card-sort study, (2) analyzing and comparing music captions co-written with DHH participants to a corpus of music captions from popular media, (3) designing and developing a semi-automated system to personalize existing music captions based on user preferences, (4) evaluating the system’s personalized captions against human-authored captions in terms of quality and user alignment, and (5) examining how closely participants’ stated preferences align with their elicited preferences from a structured caption rating task. Our findings offer new insights into the factors that impact how well DHH users' stated preference matched their ratings of specific music captions, as well as the role that current LLM-based technologies could play in caption personalization. We conclude with design recommendations to guide the development of future personalized captioning systems, including considerations for initial preference elicitation and monitoring."
+date: 2027-01-01
+venue: 'Frontiers in Computer Science'
+venue_short: 'Frontiers'
+categories: 
+  - Audio Accessibility
+citation: 'May, L., CH-Wang, S., Yang, A., Horng, S., Dang, K., Nguyen, H., Yu, Z., Lee, S., Kushalnagar, R., Muresan, S., Cartwright, M. Preference-Driven Personalization of Music Captions for Deaf and Hard-of-Hearing Audiences. To appear in <i>Frontiers in Computer Science (sec. Human-Media Interaction)</i>, 2027.'
+---
