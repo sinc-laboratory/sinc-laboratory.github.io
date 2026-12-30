@@ -74,7 +74,7 @@ cat_dict = {'eml':'Environmental Machine Listening',
             'arl': 'Audio Representation Learning',
             'nime': 'New Interfaces for Musical Expression',
             'access': 'Audio Accessibility',
-            'gen': 'Generative Audio and Music',}
+            'gen': 'Generative Audio',}
 
 import os
 for row, item in publications.iterrows():

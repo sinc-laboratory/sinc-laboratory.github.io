@@ -12,4 +12,4 @@ selected_publications:
 - /publications/2019-01-01-kumari2019edgel3
 ---
 
-We aim to learn learn compact, semantically-rich representations from large amonts of unlabeled data, which can then be transferred and used in related downstream tasks with limited labeled data. We investigate both methods to learn these representation as well as how to effectively use these representations.
+We aim to learn compact, semantically-rich representations from large amounts of unlabeled data, which can then be transferred and used in related downstream tasks with limited labeled data. We investigate both methods to learn these representations as well as how to effectively use these representations.

@@ -10,6 +10,6 @@ venue_short: 'AIIDE'
 paperurl: '/files/morse2025expressive.pdf'
 categories: 
   - Environmental Machine Listening
-  - Generative Audio and Music
+  - Generative Audio
 citation: 'Morse, J., Naderi, A., Gaudl, S., Cartwright, M., Hoover, A.K., Nelson, M.J. Expressive Range Characterization of Open Text-to-Audio Models. In <i>Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment</i>, 2025.'
 ---

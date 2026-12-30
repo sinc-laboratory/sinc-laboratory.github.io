@@ -4,6 +4,8 @@ order: 5
 image_path: /assets/images/synthassist.png
 image_description: "Screenshot from SynthAssist."
 selected_publications:
+- /publications/2026-05-04-sridhar2026audiocards
+- /publications/2024-05-11-ohshiro2024audioengineering
 - /publications/2015-05-01-cartwright2015vocalsketch
 - /publications/2014-07-01-cartwright2014synthassistquerying
 - /publications/2014-04-01-cartwright2014mixploration

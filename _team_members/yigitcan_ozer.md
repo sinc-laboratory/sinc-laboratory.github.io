@@ -4,6 +4,7 @@ name: Yigitcan Özer
 title: Yigitcan Özer
 image_path: /assets/images/people/yigitcan.jpg
 academic_title: Postdoctoral Researcher
+homepage_url: https://yiitozer.com/
 status: Current
 order: 1.5
 ---

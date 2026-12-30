@@ -1,8 +1,10 @@
 ---
 layout: single
-title: "Generative Audio and Music"
-permalink: /publications/generative-audio-and-music
-taxonomy: Generative Audio and Music
+title: "Generative Audio"
+permalink: /publications/generative-audio
+redirect_from:
+  - /publications/generative-audio-and-music
+taxonomy: Generative Audio
 classes: wide2
 ---
 
