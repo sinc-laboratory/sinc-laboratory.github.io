@@ -28,10 +28,13 @@ classes: wide2
 {% endif %}
 
 
-{% if page.code or page.data%}
+{% if page.code or page.data or page.demo %}
 <h3 class="publication__resources">Resources</h3>
 {% endif %}
 <ul>
+    {% if page.demo %}
+    <li><b>Demo:</b> <a href="{{ page.demo }}">{{ page.demoname }}</a></li>
+    {% endif %}
     {% if page.code %}
     <li><b>Code:</b> <a href="{{ page.code }}">{{ page.codename }}</a></li>
     {% endif %}
